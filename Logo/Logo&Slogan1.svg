@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 100" width="460" height="100">
+  <defs>
+    <linearGradient id="bannerDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#182022"/>
+      <stop offset="100%" stop-color="#0E1315"/>
+    </linearGradient>
+    <linearGradient id="silverGradLogoD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="emeraldGradLogoD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="460" height="100" rx="16" fill="url(#bannerDark)" stroke="#334155" stroke-width="1"/>
+
+  <!-- Isotipo actualizado -->
+  <g transform="translate(18, 18)">
+    <rect width="64" height="64" rx="14" fill="#11181A" stroke="#CBD5E1" stroke-opacity="0.25" stroke-width="1.5"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+       font-size="5.5" font-weight="700" text-anchor="middle" fill="#6EE7B7" opacity="0.45">
+      <text x="12" y="14">1</text>
+      <text x="20" y="14">0</text>
+      <text x="12" y="22">0</text>
+      <text x="44" y="14">0</text>
+      <text x="52" y="14">1</text>
+      <text x="52" y="22">1</text>
+      <text x="11.5" y="54.5">1</text>
+      <text x="52" y="54.5">0</text>
+    </g>
+
+    <g fill="#6EE7B7" opacity="0.28">
+      <circle cx="10" cy="27" r="1"/>
+      <circle cx="54" cy="27" r="1"/>
+      <circle cx="25.5" cy="53" r="1"/>
+      <circle cx="38" cy="53" r="1"/>
+    </g>
+
+    <path d="M 16 45 A 8.5 8.5 0 0 1 16 28 A 16 15 0 0 1 47 27 A 9 9 0 0 1 47 45 Z"
+          fill="#131C1B" stroke="url(#emeraldGradLogoD)" stroke-width="2.2" stroke-linejoin="round"/>
+
+    <g transform="translate(31.8, 29.8) scale(0.52) translate(-32, -32)">
+      <g fill="url(#silverGradLogoD)">
+        <path d="M 28 22 L 36 10 L 51 19 L 42 27 Z" transform="rotate(0 32 32)"/>
+        <path d="M 28 22 L 36 10 L 51 19 L 42 27 Z" transform="rotate(120 32 32)"/>
+        <path d="M 28 22 L 36 10 L 51 19 L 42 27 Z" transform="rotate(240 32 32)"/>
+      </g>
+      <circle cx="32" cy="32" r="6" fill="url(#emeraldGradLogoD)"/>
+    </g>
+
+    <g stroke-linecap="round">
+      <path d="M 22.5 46 L 18.5 52.5" stroke="#6EE7B7" stroke-width="2"/>
+      <circle cx="18.5" cy="52.5" r="2.2" fill="#6EE7B7"/>
+      <path d="M 31.75 46 V 54" stroke="#34D399" stroke-width="2"/>
+      <circle cx="31.75" cy="54" r="2.4" fill="#34D399"/>
+      <path d="M 41.0 46 L 45.0 52.5" stroke="#10B981" stroke-width="2"/>
+      <circle cx="45.0" cy="52.5" r="2.2" fill="#10B981"/>
+    </g>
+  </g>
+
+  <text x="100" y="48"
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="24"
+        font-weight="700"
+        letter-spacing="-0.3"
+        fill="#E2E8F0">
+    Juan David Arroyave
+  </text>
+
+  <text x="101" y="72"
+        font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="11.5"
+        font-weight="600"
+        letter-spacing="1.8"
+        fill="#34D399">
+    MACHINE LEARNING SOLUTIONS
+  </text>
+</svg>
