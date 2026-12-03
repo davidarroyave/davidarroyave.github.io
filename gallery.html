@@ -3,171 +3,123 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="Official website of Juan David Arroyave Ramirez.">
+    <meta name="description" content="Photo collections from Juan David Arroyave Ramirez: places, university milestones, and work.">
     <meta name="author" content="Juan David Arroyave Ramirez">
-    <meta property="og:title" content="Juan David Arroyave Ramirez">
-    <meta property="og:description" content="Official website of Juan David Arroyave Ramirez.">
-    <meta property="og:image" content="image.jpg">
-    <meta property="og:url" content="your-website-url">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <title>JuanDavid_Website</title>
+    <meta property="og:title" content="Photos | Juan David Arroyave Ramirez">
+    <meta property="og:description" content="Places, university milestones, and work worth remembering.">
+    <meta property="og:image" content="https://davidarroyave.github.io/images/profile.webp">
+    <meta property="og:url" content="https://davidarroyave.github.io/gallery.html">
+    <title>Photos | Juan David Arroyave Ramirez</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-    <!-- Header Section -->
-    <header class="header">
-        <nav class="navbar">
-            <ul class="navbar-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#projects">Projects</a></li>
-                <li><a href="gallery.html">Photos</a></li>
-                <li>
-                    <div class="dropdown">
-                        <button title="Recommended" class="dropbtn">Recommended</button>
-                        <div class="dropdown-content">
-                             <!-- <a href="#">Lorem1</a> -->
-                             <a title="GenAI-RAG Art Assistant" href="https://www.aryma.art/"target="_blank">(RAG) Aryma Art Assistant🤖</a>
-                             <a title="Discriminative Modeling" href="https://www.thesentimentcheck.com"target="_blank">Sentiment Analysis🎭</a>
-                             <a title="EcoVision" href="https://EcoVision.lat" target="_blank">♻️EcoVision👁️</a>
-                             <a title="Text Generator" href="https://text-generator-spanish.streamlit.app/" target="_blank">Creative Text Generator 📖✍️</a>
-                             <a title="Machine Learning Model" href="Scientific Paper - Machine Learning Model.pdf"target="_blank">Scientific Paper ML/AI 🔎📰</a>
-                             <a title="Computer Vision" href="EcoVision - Trabajo Escrito.pdf" target="_blank">Computer Vision</a>
-                            <a title="Bachelor's Degree Thesis" href="http://hdl.handle.net/20.500.11912/11533"target="_blank">Bachelor's Thesis</a>
-                          </div>
-                 </li>
-                           <li><a href="contact.html">Contact</a></li>
+<body class="travel-page photo-page">
+    <header class="header site-header">
+        <div class="header-row">
+            <a class="brand-lockup" href="index.html#home" aria-label="Juan David Arroyave Ramirez — home">
+                <img class="brand-wordmark" src="Logo/Logo&amp;Slogan2.svg" alt="" width="460" height="100">
+            </a>
+            <nav class="navbar" aria-label="Primary navigation">
+                <ul class="navbar-menu">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#projects">Projects</a></li>
+                    <li><a href="gallery.html" aria-current="page">Photos</a></li>
+                    <li>
+                        <details class="dropdown">
+                            <summary class="dropbtn">Recommended <span aria-hidden="true">⌄</span></summary>
+                            <div class="dropdown-content">
+                                <a title="GenAI-RAG Art Assistant" href="https://www.aryma.art/" target="_blank" rel="noopener noreferrer">(RAG) Aryma Art Assistant 🤖</a>
+                                <a title="Discriminative Modeling" href="https://www.thesentimentcheck.com" target="_blank" rel="noopener noreferrer">Sentiment Analysis 🎭</a>
+                                <a title="EcoVision" href="https://EcoVision.lat" target="_blank" rel="noopener noreferrer">♻️ EcoVision 👁️</a>
+                                <a title="Text Generator" href="https://text-generator-spanish.streamlit.app/" target="_blank" rel="noopener noreferrer">Creative Text Generator 📖✍️</a>
+                                <a title="Machine Learning Model" href="Scientific Paper - Machine Learning Model.pdf" target="_blank" rel="noopener noreferrer">Scientific Paper ML/AI 🔎📰</a>
+                                <a title="Computer Vision" href="EcoVision - Trabajo Escrito.pdf" target="_blank" rel="noopener noreferrer">Computer Vision</a>
+                                <a title="Bachelor's Degree Thesis" href="http://hdl.handle.net/20.500.11912/11533" target="_blank" rel="noopener noreferrer">Bachelor's Thesis</a>
+                            </div>
+                        </details>
+                    </li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <ul class="socials" aria-label="Social profiles">
+                <li><a href="https://twitter.com/davidjonesja" id="twitter" aria-label="X" target="_blank" rel="noopener noreferrer"><img src="https://cdn2.iconfinder.com/data/icons/threads-by-instagram/24/x-logo-twitter-new-brand-contained-256.png" alt=""></a></li>
+                <li><a href="https://instagram.com/davidjonesja" id="instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><img src="https://cdn4.iconfinder.com/data/icons/logos-brands-7/512/instagram_icon-instagram_buttoninstegram-256.png" alt=""></a></li>
+                <li><a href="https://www.linkedin.com/in/davidarroyave/" id="linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-256.png" alt=""></a></li>
+                <li><a href="https://github.com/davidarroyave/" id="Github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><img src="https://cdn4.iconfinder.com/data/icons/hexagon-black-social/60/github-256.png" alt=""></a></li>
             </ul>
-        </nav>
-        <ul class="socials">
-            <li><a href="https://twitter.com/davidjonesja" id="twitter" target="_blank" rel="noopener noreferrer"><img src="https://cdn2.iconfinder.com/data/icons/threads-by-instagram/24/x-logo-twitter-new-brand-contained-256.png" width="22px" height="20px" style="border-radius: 20px;" alt="Twitter"></a></li>
-            <li><a href="https://instagram.com/davidjonesja" id="instagram" target="_blank" rel="noopener noreferrer"><img src="https://cdn4.iconfinder.com/data/icons/logos-brands-7/512/instagram_icon-instagram_buttoninstegram-256.png" height="20px" width="20px" style="border-radius: 20px;" alt="Instagram"></a></li>
-            <li><a href="https://www.linkedin.com/in/davidarroyave/" id="linkedin" target="_blank" rel="noopener noreferrer"><img src="https://cdn2.iconfinder.com/data/icons/social-media-2285/512/1_Linkedin_unofficial_colored_svg-256.png" height="20px" width="20px" alt="LinkedIn"></a></li>
-            <li><a href="https://github.com/davidarroyave/" id="Github" target="_blank" rel="noopener noreferrer"><img src="https://cdn4.iconfinder.com/data/icons/hexagon-black-social/60/github-256.png" height="20px" width="20px" alt="Github"></a></li>
-        </ul>
-        <div class="video-banner">
-            <video autoplay muted loop playsinline class="background-video">
-                <source src="video\MediaVideoWeb1.mp4" type="video/mp4">
-                <img src="fallback.jpg" alt="Video not supported" class="background-video-fallback">
-                Your browser does not support the video tag.
-            </video>
         </div>
     </header>
+    <div class="video-banner" role="img" aria-label="A short loop of code and machine-learning work">
+        <video autoplay muted loop playsinline preload="metadata" poster="video/portfolio-strip-poster.webp" class="background-video" aria-hidden="true">
+            <source src="video/portfolio-strip.mp4" type="video/mp4">
+        </video>
+        <span class="banner-label">Ideas in motion <span aria-hidden="true">·</span> AI, data &amp; delivery</span>
+    </div>
 
-    <div class="row">
-        <div class="column">
-          <img src="images\photo1.jpg">
-          <img src="images\photo2.jpg">
-          <img src="images\photo3.jpg">
-          <img src="images\photo4.jpg">
-          <img src="images\photo5.jpg">
-          <img src="images\photo6.jpg">
-          <img src="images\photo7.jpg">
-          <img src="images\05964.jpg">
-          <img src="images\53908.jpg">
-          <img src="images\WA0005.jpg">
-        </div>
-        <br><br>
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video2.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-            <br>
-            <img src="images\30480.jpg">
-            <br>
-        <div class="video-column">
-            <br>
-            <video autoplay muted loop>
-                <source src="video\video1.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+    <main class="travel-journal" data-photo-gallery>
+        <section class="travel-journal-hero" aria-labelledby="journal-title">
+            <div class="journal-intro-copy">
+                <p class="section-eyebrow">Places · University · Work</p>
+                <h1 id="journal-title">A collection of <span>life in motion.</span></h1>
+                <p>Browse destinations, university milestones, and moments from projects and technical events—all in one place.</p>
             </div>
-            <br>
-        <img src="images\WA0010.jpg">
-
-    </div>
-        <div class="column">
-          <img src="images\photo8.jpg">
-          <img src="images\photo9.jpg">
-          <img src="images\photo10.jpg">
-          <img src="images\photo11.jpg">
-          <img src="images\photo12.jpg">
-          <img src="images\photo13.jpg">
-          <img src="images\44140.jpg">
-          <img src="images\13001.jpg">
-          <img src="images\19747.jpg">
-
-        </div>
-    </div>
-
-    <div class="video_gallery">
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video3.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video4.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video5.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video6.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video7.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        <div class="video-column">
-            <video autoplay muted loop>
-                <source src="video\video8.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-        </div>
-        
-        </div> 
-        <!-- UPB Section Using "dashboards id on JS for this gallery in the midtime." -->
-        <section id="dashboards" class="dashboard-selection">
-            <div class="carousel3">
-                <h2></h2>
-                <br>
-                <button class="prev-btn" onclick="prevSlide1()" aria-label="Previous slide">
-                    &#10094;
-                </button>
-                <div class="carousel-images">
-                    <img src="images\Diploma-JA-UAO-02.jpg" class="gallery-image" alt="UAO-02">
-                    <img src="images\UPB2.JPG" class="gallery-image" alt="UPB1">
-                    <img src="images\UPB1.JPG" class="gallery-image" alt="UPB2">
-                    <img src="images\UPB3.JPG" class="gallery-image" alt="UPB3">
-                    <img src="images\UPB4.jpg" class="gallery-image" alt="UPB4">
-                    <img src="images\UPB5.jpg" class="gallery-image" alt="UPB5">
-                    <img src="images\UPB6.jpg" class="gallery-image" alt="UPB6">
-                    <img src="images\1904.jpg" class="gallery-image" alt="UPB6">
-                    <img src="images\grad-01.jpg" class="gallery-image" alt="UAO-grad-01">
-                    <img src="images\grad-02.jpg" class="gallery-image" alt="UAO-grad-02">
-                    <img src="images\grad-04.jpg" class="gallery-image" alt="UAO-grad-04">
-
-                </div>
-                <button class="next-btn" onclick="nextSlide1()" aria-label="Next slide">
-                    &#10095;
-                </button>
+            <div class="travel-stats" aria-label="Photo collection totals">
+                <div><strong data-stat-collections>0</strong><span>collections</span></div>
+                <div><strong data-stat-categories>0</strong><span>categories</span></div>
+                <div><strong data-stat-photos>0</strong><span>photographs</span></div>
             </div>
         </section>
-        
-        <script src="script.js"></script>
+
+        <section class="travel-browser" aria-labelledby="places-title">
+            <div class="travel-browser-heading">
+                <div>
+                    <p class="section-eyebrow">Browse the archive</p>
+                    <h2 id="places-title">Choose a collection</h2>
+                </div>
+                <p class="travel-status" data-gallery-status role="status" aria-live="polite"></p>
+            </div>
+            <div class="travel-filters" data-category-filters role="group" aria-label="Filter photo collections by category"></div>
+            <div class="destination-grid" data-collection-grid></div>
+
+            <section class="photo-gallery-panel" data-photo-panel aria-labelledby="selected-destination-title" hidden>
+                <div class="photo-gallery-heading">
+                    <div>
+                        <p class="section-eyebrow" data-active-category></p>
+                        <h2 id="selected-destination-title" data-active-title></h2>
+                        <p class="photo-gallery-count" data-active-count></p>
+                    </div>
+                    <button class="back-to-places" type="button" data-close-gallery>
+                        <span aria-hidden="true">←</span> All collections
+                    </button>
+                </div>
+                <div class="travel-photo-grid" data-photo-grid></div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="travel-footer">
+        <a class="footer-brand" href="index.html#home" aria-label="Back to Juan David Arroyave Ramirez's home page">
+            <img class="footer-wordmark footer-wordmark--light" src="Logo/Logo&amp;Slogan2.svg" alt="" width="460" height="100">
+        </a>
+        <p>More places, more stories. <a href="index.html">Back to the portfolio <span aria-hidden="true">↗</span></a></p>
+    </footer>
+
+    <dialog class="travel-lightbox" data-lightbox aria-label="Photo viewer">
+        <div class="lightbox-content">
+            <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close photo viewer">×</button>
+            <button class="lightbox-nav lightbox-previous" type="button" data-lightbox-previous aria-label="Previous photo">←</button>
+            <figure class="lightbox-figure">
+                <img data-lightbox-image alt="">
+                <figcaption>
+                    <span data-lightbox-caption></span>
+                    <span class="lightbox-position" data-lightbox-position></span>
+                </figcaption>
+            </figure>
+            <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Next photo">→</button>
+        </div>
+    </dialog>
+
+    <script src="photo-gallery-data.js" defer></script>
+    <script src="photo-gallery.js" defer></script>
 </body>
 </html>
