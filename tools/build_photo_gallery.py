@@ -32,14 +32,17 @@ PROFILE_MAX_EDGE = 900
 
 # Optional cover and first-image overrides curate collection cards and carousel order.
 COVER_IMAGES = {
-    ("france", "paris"): "IMG20261030203023.jpg",
+    ("france", "paris"): "IMG20261030203704.jpg",
     ("spain", "toledo"): "IMG20261024142646.jpg",
-    ("places", "colombia"): "photo9.jpg",
+    ("places", "colombia"): "IMG20261127210059.jpg",
     ("places", "islands"): "photo3.jpg",
     ("university", "university"): "UPB4.jpg",
     ("university", "certificates"): "PowerBICourse_001.jpg",
     ("work", "dashboards"): "mlflowpic2.jpg",
     ("work", "conferences"): "Pycon_IMG_20260726.jpg",
+    ("places", "switzerland"): "IMG20261101132814.jpg",
+    ("spain", "madrid"): "IMG20261022153836.jpg",
+    ("spain", "tenerife"): "IMG20261029112148.jpg",
 }
 
 FIRST_IMAGES = {
@@ -50,13 +53,16 @@ FIRST_IMAGES = {
 COLLECTION_ORDER = {
     "places-colombia": 0,
     "places-islands": 1,
-    "france-paris": 2,
-    "spain-toledo": 3,
-    "university-university": 4,
-    "work-work": 5,
-    "university-certificates": 6,
-    "work-conferences": 7,
-    "work-dashboards": 8,
+    "places-switzerland": 2,
+    "france-paris": 3,
+    "spain-madrid": 4,
+    "spain-tenerife": 5,
+    "spain-toledo": 6,
+    "university-university": 7,
+    "work-work": 8,
+    "university-certificates": 9,
+    "work-conferences": 10,
+    "work-dashboards": 11,
 }
 
 SOURCE_CATEGORY_LABELS = {

@@ -4,9 +4,9 @@ window.PHOTO_COLLECTIONS = [
     "category": "Places",
     "title": "Colombia",
     "subtitle": "",
-    "count": 15,
+    "count": 21,
     "showInGallery": true,
-    "cover": "images/photo-gallery/places/colombia/photo9.webp",
+    "cover": "images/photo-gallery/places/colombia/IMG20261127210059.webp",
     "images": [
       {
         "src": "images/photo-gallery/places/colombia/05964.webp",
@@ -45,56 +45,92 @@ window.PHOTO_COLLECTIONS = [
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo10.webp",
+        "src": "images/photo-gallery/places/colombia/IMG20261115203813.webp",
         "alt": "Places — Colombia — photo 7",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo11.webp",
+        "src": "images/photo-gallery/places/colombia/IMG20261126105732.webp",
         "alt": "Places — Colombia — photo 8",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo12.webp",
+        "src": "images/photo-gallery/places/colombia/IMG20261127205129.webp",
         "alt": "Places — Colombia — photo 9",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo13.webp",
+        "src": "images/photo-gallery/places/colombia/IMG20261127210059.webp",
         "alt": "Places — Colombia — photo 10",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo2.webp",
+        "src": "images/photo-gallery/places/colombia/IMG20261127210647.webp",
         "alt": "Places — Colombia — photo 11",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo8.webp",
+        "src": "images/photo-gallery/places/colombia/IMG20261127214402.webp",
         "alt": "Places — Colombia — photo 12",
-        "width": 1200,
-        "height": 1600
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/photo9.webp",
+        "src": "images/photo-gallery/places/colombia/photo10.webp",
         "alt": "Places — Colombia — photo 13",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/places/colombia/WA0005.webp",
+        "src": "images/photo-gallery/places/colombia/photo11.webp",
         "alt": "Places — Colombia — photo 14",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/colombia/photo12.webp",
+        "alt": "Places — Colombia — photo 15",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/colombia/photo13.webp",
+        "alt": "Places — Colombia — photo 16",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/colombia/photo2.webp",
+        "alt": "Places — Colombia — photo 17",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/colombia/photo8.webp",
+        "alt": "Places — Colombia — photo 18",
+        "width": 1200,
+        "height": 1600
+      },
+      {
+        "src": "images/photo-gallery/places/colombia/photo9.webp",
+        "alt": "Places — Colombia — photo 19",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/colombia/WA0005.webp",
+        "alt": "Places — Colombia — photo 20",
         "width": 1440,
         "height": 1920
       },
       {
         "src": "images/photo-gallery/places/colombia/WA0010.webp",
-        "alt": "Places — Colombia — photo 15",
+        "alt": "Places — Colombia — photo 21",
         "width": 1600,
         "height": 900
       }
@@ -142,13 +178,456 @@ window.PHOTO_COLLECTIONS = [
     ]
   },
   {
+    "id": "places-switzerland",
+    "category": "Places",
+    "title": "Switzerland",
+    "subtitle": "",
+    "count": 72,
+    "showInGallery": true,
+    "cover": "images/photo-gallery/places/switzerland/IMG20261101132814.webp",
+    "images": [
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031094342.webp",
+        "alt": "Places — Switzerland — photo 1",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031095620.webp",
+        "alt": "Places — Switzerland — photo 2",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031100023.webp",
+        "alt": "Places — Switzerland — photo 3",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031100344.webp",
+        "alt": "Places — Switzerland — photo 4",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031101312.webp",
+        "alt": "Places — Switzerland — photo 5",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031101947.webp",
+        "alt": "Places — Switzerland — photo 6",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031101954.webp",
+        "alt": "Places — Switzerland — photo 7",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031104427.webp",
+        "alt": "Places — Switzerland — photo 8",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031110148.webp",
+        "alt": "Places — Switzerland — photo 9",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031111329.webp",
+        "alt": "Places — Switzerland — photo 10",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031111338.webp",
+        "alt": "Places — Switzerland — photo 11",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031111722.webp",
+        "alt": "Places — Switzerland — photo 12",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031112234.webp",
+        "alt": "Places — Switzerland — photo 13",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031112645.webp",
+        "alt": "Places — Switzerland — photo 14",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031113938.webp",
+        "alt": "Places — Switzerland — photo 15",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031115946.webp",
+        "alt": "Places — Switzerland — photo 16",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031120100.webp",
+        "alt": "Places — Switzerland — photo 17",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031121944.webp",
+        "alt": "Places — Switzerland — photo 18",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031122733.webp",
+        "alt": "Places — Switzerland — photo 19",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031122743.webp",
+        "alt": "Places — Switzerland — photo 20",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031122755.webp",
+        "alt": "Places — Switzerland — photo 21",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031123425.webp",
+        "alt": "Places — Switzerland — photo 22",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031123825.webp",
+        "alt": "Places — Switzerland — photo 23",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031162358.webp",
+        "alt": "Places — Switzerland — photo 24",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031170752.webp",
+        "alt": "Places — Switzerland — photo 25",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031170919.webp",
+        "alt": "Places — Switzerland — photo 26",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261031170927.webp",
+        "alt": "Places — Switzerland — photo 27",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101084312.webp",
+        "alt": "Places — Switzerland — photo 28",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101091302.webp",
+        "alt": "Places — Switzerland — photo 29",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101091445.webp",
+        "alt": "Places — Switzerland — photo 30",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101093521.webp",
+        "alt": "Places — Switzerland — photo 31",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101094732_01.webp",
+        "alt": "Places — Switzerland — photo 32",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101094842.webp",
+        "alt": "Places — Switzerland — photo 33",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101095614.webp",
+        "alt": "Places — Switzerland — photo 34",
+        "width": 1920,
+        "height": 667
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101095807.webp",
+        "alt": "Places — Switzerland — photo 35",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101121212.webp",
+        "alt": "Places — Switzerland — photo 36",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101121231.webp",
+        "alt": "Places — Switzerland — photo 37",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101124958.webp",
+        "alt": "Places — Switzerland — photo 38",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101125215.webp",
+        "alt": "Places — Switzerland — photo 39",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101125824.webp",
+        "alt": "Places — Switzerland — photo 40",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101125836.webp",
+        "alt": "Places — Switzerland — photo 41",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101130735_01.webp",
+        "alt": "Places — Switzerland — photo 42",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101130744.webp",
+        "alt": "Places — Switzerland — photo 43",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131040.webp",
+        "alt": "Places — Switzerland — photo 44",
+        "width": 1920,
+        "height": 1044
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131113.webp",
+        "alt": "Places — Switzerland — photo 45",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131328.webp",
+        "alt": "Places — Switzerland — photo 46",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131552.webp",
+        "alt": "Places — Switzerland — photo 47",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131616.webp",
+        "alt": "Places — Switzerland — photo 48",
+        "width": 1920,
+        "height": 716
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131621.webp",
+        "alt": "Places — Switzerland — photo 49",
+        "width": 1920,
+        "height": 878
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131739.webp",
+        "alt": "Places — Switzerland — photo 50",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131843.webp",
+        "alt": "Places — Switzerland — photo 51",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101131909.webp",
+        "alt": "Places — Switzerland — photo 52",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132046.webp",
+        "alt": "Places — Switzerland — photo 53",
+        "width": 1920,
+        "height": 1179
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132516.webp",
+        "alt": "Places — Switzerland — photo 54",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132535.webp",
+        "alt": "Places — Switzerland — photo 55",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132703.webp",
+        "alt": "Places — Switzerland — photo 56",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132809.webp",
+        "alt": "Places — Switzerland — photo 57",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132814.webp",
+        "alt": "Places — Switzerland — photo 58",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101132959.webp",
+        "alt": "Places — Switzerland — photo 59",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101133746.webp",
+        "alt": "Places — Switzerland — photo 60",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101135252.webp",
+        "alt": "Places — Switzerland — photo 61",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101135739.webp",
+        "alt": "Places — Switzerland — photo 62",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101135740.webp",
+        "alt": "Places — Switzerland — photo 63",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101140049.webp",
+        "alt": "Places — Switzerland — photo 64",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101140103.webp",
+        "alt": "Places — Switzerland — photo 65",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101151238.webp",
+        "alt": "Places — Switzerland — photo 66",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101151731.webp",
+        "alt": "Places — Switzerland — photo 67",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101152103.webp",
+        "alt": "Places — Switzerland — photo 68",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101152105.webp",
+        "alt": "Places — Switzerland — photo 69",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101152755.webp",
+        "alt": "Places — Switzerland — photo 70",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101171049.webp",
+        "alt": "Places — Switzerland — photo 71",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/places/switzerland/IMG20261101171724.webp",
+        "alt": "Places — Switzerland — photo 72",
+        "width": 1440,
+        "height": 1920
+      }
+    ]
+  },
+  {
     "id": "france-paris",
     "category": "Places",
     "title": "Paris",
     "subtitle": "France",
     "count": 80,
     "showInGallery": true,
-    "cover": "images/photo-gallery/France/Paris/IMG20261030203023.webp",
+    "cover": "images/photo-gallery/France/Paris/IMG20261030203704.webp",
     "images": [
       {
         "src": "images/photo-gallery/France/Paris/IMG20261030141217.webp",
@@ -633,167 +1112,1329 @@ window.PHOTO_COLLECTIONS = [
     ]
   },
   {
+    "id": "spain-madrid",
+    "category": "Places",
+    "title": "Madrid",
+    "subtitle": "Spain",
+    "count": 90,
+    "showInGallery": true,
+    "cover": "images/photo-gallery/Spain/Madrid/IMG20261022153836.webp",
+    "images": [
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021153313.webp",
+        "alt": "Madrid, Spain — photo 1",
+        "width": 874,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021153823.webp",
+        "alt": "Madrid, Spain — photo 2",
+        "width": 874,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021155852.webp",
+        "alt": "Madrid, Spain — photo 3",
+        "width": 874,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021155915.webp",
+        "alt": "Madrid, Spain — photo 4",
+        "width": 874,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021155925.webp",
+        "alt": "Madrid, Spain — photo 5",
+        "width": 874,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021164905.webp",
+        "alt": "Madrid, Spain — photo 6",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021164952.webp",
+        "alt": "Madrid, Spain — photo 7",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021164957.webp",
+        "alt": "Madrid, Spain — photo 8",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021165258.webp",
+        "alt": "Madrid, Spain — photo 9",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021165321.webp",
+        "alt": "Madrid, Spain — photo 10",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021165329.webp",
+        "alt": "Madrid, Spain — photo 11",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021165339.webp",
+        "alt": "Madrid, Spain — photo 12",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021165440.webp",
+        "alt": "Madrid, Spain — photo 13",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021170227.webp",
+        "alt": "Madrid, Spain — photo 14",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021170439.webp",
+        "alt": "Madrid, Spain — photo 15",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021172302.webp",
+        "alt": "Madrid, Spain — photo 16",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021172440.webp",
+        "alt": "Madrid, Spain — photo 17",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021172634.webp",
+        "alt": "Madrid, Spain — photo 18",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021172954.webp",
+        "alt": "Madrid, Spain — photo 19",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021173007.webp",
+        "alt": "Madrid, Spain — photo 20",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021173359.webp",
+        "alt": "Madrid, Spain — photo 21",
+        "width": 1920,
+        "height": 817
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021173549.webp",
+        "alt": "Madrid, Spain — photo 22",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021175114.webp",
+        "alt": "Madrid, Spain — photo 23",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021175141.webp",
+        "alt": "Madrid, Spain — photo 24",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021175157.webp",
+        "alt": "Madrid, Spain — photo 25",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021175204.webp",
+        "alt": "Madrid, Spain — photo 26",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021175215.webp",
+        "alt": "Madrid, Spain — photo 27",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021175412.webp",
+        "alt": "Madrid, Spain — photo 28",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021182245.webp",
+        "alt": "Madrid, Spain — photo 29",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021182607.webp",
+        "alt": "Madrid, Spain — photo 30",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021182910.webp",
+        "alt": "Madrid, Spain — photo 31",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021183158.webp",
+        "alt": "Madrid, Spain — photo 32",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021190111.webp",
+        "alt": "Madrid, Spain — photo 33",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021190756.webp",
+        "alt": "Madrid, Spain — photo 34",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021190757.webp",
+        "alt": "Madrid, Spain — photo 35",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021190817.webp",
+        "alt": "Madrid, Spain — photo 36",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021191916.webp",
+        "alt": "Madrid, Spain — photo 37",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021192114.webp",
+        "alt": "Madrid, Spain — photo 38",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021192326.webp",
+        "alt": "Madrid, Spain — photo 39",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021192346.webp",
+        "alt": "Madrid, Spain — photo 40",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021192539.webp",
+        "alt": "Madrid, Spain — photo 41",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021194352.webp",
+        "alt": "Madrid, Spain — photo 42",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021200614.webp",
+        "alt": "Madrid, Spain — photo 43",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021202633.webp",
+        "alt": "Madrid, Spain — photo 44",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021211246.webp",
+        "alt": "Madrid, Spain — photo 45",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021211327.webp",
+        "alt": "Madrid, Spain — photo 46",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021211944.webp",
+        "alt": "Madrid, Spain — photo 47",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021211957.webp",
+        "alt": "Madrid, Spain — photo 48",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021212013.webp",
+        "alt": "Madrid, Spain — photo 49",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021212524.webp",
+        "alt": "Madrid, Spain — photo 50",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021212651.webp",
+        "alt": "Madrid, Spain — photo 51",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261021213404.webp",
+        "alt": "Madrid, Spain — photo 52",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022082228.webp",
+        "alt": "Madrid, Spain — photo 53",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022104501.webp",
+        "alt": "Madrid, Spain — photo 54",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022104511.webp",
+        "alt": "Madrid, Spain — photo 55",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022104951.webp",
+        "alt": "Madrid, Spain — photo 56",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022105406.webp",
+        "alt": "Madrid, Spain — photo 57",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022105409.webp",
+        "alt": "Madrid, Spain — photo 58",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022110819.webp",
+        "alt": "Madrid, Spain — photo 59",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022110908.webp",
+        "alt": "Madrid, Spain — photo 60",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022111346.webp",
+        "alt": "Madrid, Spain — photo 61",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022112716.webp",
+        "alt": "Madrid, Spain — photo 62",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022113209.webp",
+        "alt": "Madrid, Spain — photo 63",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022113356.webp",
+        "alt": "Madrid, Spain — photo 64",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022114733.webp",
+        "alt": "Madrid, Spain — photo 65",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022130644.webp",
+        "alt": "Madrid, Spain — photo 66",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022132809.webp",
+        "alt": "Madrid, Spain — photo 67",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022132923.webp",
+        "alt": "Madrid, Spain — photo 68",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022134406.webp",
+        "alt": "Madrid, Spain — photo 69",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022134651.webp",
+        "alt": "Madrid, Spain — photo 70",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022135454.webp",
+        "alt": "Madrid, Spain — photo 71",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022141249.webp",
+        "alt": "Madrid, Spain — photo 72",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022141435.webp",
+        "alt": "Madrid, Spain — photo 73",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022141444_02.webp",
+        "alt": "Madrid, Spain — photo 74",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022141445.webp",
+        "alt": "Madrid, Spain — photo 75",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022141853.webp",
+        "alt": "Madrid, Spain — photo 76",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022141918.webp",
+        "alt": "Madrid, Spain — photo 77",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022152247.webp",
+        "alt": "Madrid, Spain — photo 78",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022152446.webp",
+        "alt": "Madrid, Spain — photo 79",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022153803.webp",
+        "alt": "Madrid, Spain — photo 80",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022153835.webp",
+        "alt": "Madrid, Spain — photo 81",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022153836.webp",
+        "alt": "Madrid, Spain — photo 82",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022153851.webp",
+        "alt": "Madrid, Spain — photo 83",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022153950.webp",
+        "alt": "Madrid, Spain — photo 84",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022154008.webp",
+        "alt": "Madrid, Spain — photo 85",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022154306.webp",
+        "alt": "Madrid, Spain — photo 86",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022154411.webp",
+        "alt": "Madrid, Spain — photo 87",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022154936.webp",
+        "alt": "Madrid, Spain — photo 88",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022155420.webp",
+        "alt": "Madrid, Spain — photo 89",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Madrid/IMG20261022155422.webp",
+        "alt": "Madrid, Spain — photo 90",
+        "width": 1440,
+        "height": 1920
+      }
+    ]
+  },
+  {
+    "id": "spain-tenerife",
+    "category": "Places",
+    "title": "Tenerife",
+    "subtitle": "Spain",
+    "count": 26,
+    "showInGallery": true,
+    "cover": "images/photo-gallery/Spain/Tenerife/IMG20261029112148.webp",
+    "images": [
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261028182611.webp",
+        "alt": "Tenerife, Spain — photo 1",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261028183203.webp",
+        "alt": "Tenerife, Spain — photo 2",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261028184048.webp",
+        "alt": "Tenerife, Spain — photo 3",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261028185836.webp",
+        "alt": "Tenerife, Spain — photo 4",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261028195135.webp",
+        "alt": "Tenerife, Spain — photo 5",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029111352.webp",
+        "alt": "Tenerife, Spain — photo 6",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029111403.webp",
+        "alt": "Tenerife, Spain — photo 7",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029111827.webp",
+        "alt": "Tenerife, Spain — photo 8",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029112148.webp",
+        "alt": "Tenerife, Spain — photo 9",
+        "width": 1880,
+        "height": 1547
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029112151.webp",
+        "alt": "Tenerife, Spain — photo 10",
+        "width": 1920,
+        "height": 1334
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029113100.webp",
+        "alt": "Tenerife, Spain — photo 11",
+        "width": 1920,
+        "height": 1203
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029115310.webp",
+        "alt": "Tenerife, Spain — photo 12",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029115414.webp",
+        "alt": "Tenerife, Spain — photo 13",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029121118.webp",
+        "alt": "Tenerife, Spain — photo 14",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029121308.webp",
+        "alt": "Tenerife, Spain — photo 15",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029121426.webp",
+        "alt": "Tenerife, Spain — photo 16",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029121440.webp",
+        "alt": "Tenerife, Spain — photo 17",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029122101.webp",
+        "alt": "Tenerife, Spain — photo 18",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029122120.webp",
+        "alt": "Tenerife, Spain — photo 19",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029122125.webp",
+        "alt": "Tenerife, Spain — photo 20",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029122139.webp",
+        "alt": "Tenerife, Spain — photo 21",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029122302.webp",
+        "alt": "Tenerife, Spain — photo 22",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029124707.webp",
+        "alt": "Tenerife, Spain — photo 23",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029124718.webp",
+        "alt": "Tenerife, Spain — photo 24",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029124914.webp",
+        "alt": "Tenerife, Spain — photo 25",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Tenerife/IMG20261029134851.webp",
+        "alt": "Tenerife, Spain — photo 26",
+        "width": 1440,
+        "height": 1920
+      }
+    ]
+  },
+  {
     "id": "spain-toledo",
     "category": "Places",
     "title": "Toledo",
     "subtitle": "Spain",
-    "count": 26,
+    "count": 100,
     "showInGallery": true,
     "cover": "images/photo-gallery/Spain/Toledo/IMG20261024142646.webp",
     "images": [
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261023105532.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261022210229.webp",
         "alt": "Toledo, Spain — photo 1",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261023134918.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261022210251.webp",
         "alt": "Toledo, Spain — photo 2",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261023134926.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261022210346.webp",
         "alt": "Toledo, Spain — photo 3",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261023194031.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261022212351.webp",
         "alt": "Toledo, Spain — photo 4",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261024142646.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023083619.webp",
         "alt": "Toledo, Spain — photo 5",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261025135224.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023083632.webp",
         "alt": "Toledo, Spain — photo 6",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261025140920.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023083809.webp",
         "alt": "Toledo, Spain — photo 7",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172832.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023084010.webp",
         "alt": "Toledo, Spain — photo 8",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261025175506.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023084030.webp",
         "alt": "Toledo, Spain — photo 9",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261025181923.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023084136.webp",
         "alt": "Toledo, Spain — photo 10",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261025232413.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023084145.webp",
         "alt": "Toledo, Spain — photo 11",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261026194253.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023091343.webp",
         "alt": "Toledo, Spain — photo 12",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261026195951.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023092408.webp",
         "alt": "Toledo, Spain — photo 13",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261026203942.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023104619.webp",
         "alt": "Toledo, Spain — photo 14",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261028183203.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023105258.webp",
         "alt": "Toledo, Spain — photo 15",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261028185836.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023105345.webp",
         "alt": "Toledo, Spain — photo 16",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029111827.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023105532.webp",
         "alt": "Toledo, Spain — photo 17",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029112148.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023133438.webp",
         "alt": "Toledo, Spain — photo 18",
-        "width": 1880,
-        "height": 1547
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029121118.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023133538.webp",
         "alt": "Toledo, Spain — photo 19",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029121308.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023134918.webp",
         "alt": "Toledo, Spain — photo 20",
-        "width": 1920,
-        "height": 1440
+        "width": 1440,
+        "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029122125.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023134926.webp",
         "alt": "Toledo, Spain — photo 21",
         "width": 1920,
         "height": 1440
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029122139.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023194031.webp",
         "alt": "Toledo, Spain — photo 22",
-        "width": 1440,
-        "height": 1920
-      },
-      {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029122302.webp",
-        "alt": "Toledo, Spain — photo 23",
-        "width": 1440,
-        "height": 1920
-      },
-      {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029124707.webp",
-        "alt": "Toledo, Spain — photo 24",
         "width": 1920,
         "height": 1440
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029124914.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023194712.webp",
+        "alt": "Toledo, Spain — photo 23",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023194736.webp",
+        "alt": "Toledo, Spain — photo 24",
+        "width": 1920,
+        "height": 524
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023195343.webp",
         "alt": "Toledo, Spain — photo 25",
         "width": 1440,
         "height": 1920
       },
       {
-        "src": "images/photo-gallery/Spain/Toledo/IMG20261029134851.webp",
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023201510.webp",
         "alt": "Toledo, Spain — photo 26",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023201528.webp",
+        "alt": "Toledo, Spain — photo 27",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023201843.webp",
+        "alt": "Toledo, Spain — photo 28",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023201919.webp",
+        "alt": "Toledo, Spain — photo 29",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023202118.webp",
+        "alt": "Toledo, Spain — photo 30",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023202245.webp",
+        "alt": "Toledo, Spain — photo 31",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023203826.webp",
+        "alt": "Toledo, Spain — photo 32",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023204044.webp",
+        "alt": "Toledo, Spain — photo 33",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023204347.webp",
+        "alt": "Toledo, Spain — photo 34",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023204519.webp",
+        "alt": "Toledo, Spain — photo 35",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023204528.webp",
+        "alt": "Toledo, Spain — photo 36",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023204534.webp",
+        "alt": "Toledo, Spain — photo 37",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023205021.webp",
+        "alt": "Toledo, Spain — photo 38",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023205641.webp",
+        "alt": "Toledo, Spain — photo 39",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023210248.webp",
+        "alt": "Toledo, Spain — photo 40",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023210712.webp",
+        "alt": "Toledo, Spain — photo 41",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023210749.webp",
+        "alt": "Toledo, Spain — photo 42",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023211349.webp",
+        "alt": "Toledo, Spain — photo 43",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023211520.webp",
+        "alt": "Toledo, Spain — photo 44",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023212408.webp",
+        "alt": "Toledo, Spain — photo 45",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261023212440.webp",
+        "alt": "Toledo, Spain — photo 46",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261024134212.webp",
+        "alt": "Toledo, Spain — photo 47",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261024134216.webp",
+        "alt": "Toledo, Spain — photo 48",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261024142646.webp",
+        "alt": "Toledo, Spain — photo 49",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025084143.webp",
+        "alt": "Toledo, Spain — photo 50",
+        "width": 1920,
+        "height": 622
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025134215.webp",
+        "alt": "Toledo, Spain — photo 51",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025134521.webp",
+        "alt": "Toledo, Spain — photo 52",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025134725.webp",
+        "alt": "Toledo, Spain — photo 53",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025135224.webp",
+        "alt": "Toledo, Spain — photo 54",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025135231.webp",
+        "alt": "Toledo, Spain — photo 55",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025140513.webp",
+        "alt": "Toledo, Spain — photo 56",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025140920.webp",
+        "alt": "Toledo, Spain — photo 57",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025142434.webp",
+        "alt": "Toledo, Spain — photo 58",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025142802.webp",
+        "alt": "Toledo, Spain — photo 59",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172038.webp",
+        "alt": "Toledo, Spain — photo 60",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172510.webp",
+        "alt": "Toledo, Spain — photo 61",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172734.webp",
+        "alt": "Toledo, Spain — photo 62",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172832.webp",
+        "alt": "Toledo, Spain — photo 63",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172837.webp",
+        "alt": "Toledo, Spain — photo 64",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025172913.webp",
+        "alt": "Toledo, Spain — photo 65",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025173159.webp",
+        "alt": "Toledo, Spain — photo 66",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025173205.webp",
+        "alt": "Toledo, Spain — photo 67",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025173825.webp",
+        "alt": "Toledo, Spain — photo 68",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025175506.webp",
+        "alt": "Toledo, Spain — photo 69",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025175509.webp",
+        "alt": "Toledo, Spain — photo 70",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025175518.webp",
+        "alt": "Toledo, Spain — photo 71",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025181726.webp",
+        "alt": "Toledo, Spain — photo 72",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025181923.webp",
+        "alt": "Toledo, Spain — photo 73",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025195119.webp",
+        "alt": "Toledo, Spain — photo 74",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025232346.webp",
+        "alt": "Toledo, Spain — photo 75",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025232413.webp",
+        "alt": "Toledo, Spain — photo 76",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261025232455.webp",
+        "alt": "Toledo, Spain — photo 77",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026194253.webp",
+        "alt": "Toledo, Spain — photo 78",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026194419.webp",
+        "alt": "Toledo, Spain — photo 79",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026195832.webp",
+        "alt": "Toledo, Spain — photo 80",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026195932.webp",
+        "alt": "Toledo, Spain — photo 81",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026195951.webp",
+        "alt": "Toledo, Spain — photo 82",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026200047.webp",
+        "alt": "Toledo, Spain — photo 83",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026203155.webp",
+        "alt": "Toledo, Spain — photo 84",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026203942.webp",
+        "alt": "Toledo, Spain — photo 85",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026204554.webp",
+        "alt": "Toledo, Spain — photo 86",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026210226.webp",
+        "alt": "Toledo, Spain — photo 87",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026211533.webp",
+        "alt": "Toledo, Spain — photo 88",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026212131.webp",
+        "alt": "Toledo, Spain — photo 89",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026212204.webp",
+        "alt": "Toledo, Spain — photo 90",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026212326.webp",
+        "alt": "Toledo, Spain — photo 91",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026212406.webp",
+        "alt": "Toledo, Spain — photo 92",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026212417.webp",
+        "alt": "Toledo, Spain — photo 93",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026213330.webp",
+        "alt": "Toledo, Spain — photo 94",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261026221308.webp",
+        "alt": "Toledo, Spain — photo 95",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261027094151.webp",
+        "alt": "Toledo, Spain — photo 96",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261027094201.webp",
+        "alt": "Toledo, Spain — photo 97",
+        "width": 1920,
+        "height": 1440
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261027094242.webp",
+        "alt": "Toledo, Spain — photo 98",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261027134416.webp",
+        "alt": "Toledo, Spain — photo 99",
+        "width": 1440,
+        "height": 1920
+      },
+      {
+        "src": "images/photo-gallery/Spain/Toledo/IMG20261027135958.webp",
+        "alt": "Toledo, Spain — photo 100",
         "width": 1440,
         "height": 1920
       }
