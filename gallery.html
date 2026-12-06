@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Photo collections from Juan David Arroyave Ramirez: places, university milestones, and work.">
+    <meta name="description" content="Photo and video collections from Juan David Arroyave Ramirez: places, university milestones, and work.">
     <meta name="author" content="Juan David Arroyave Ramirez">
-    <meta property="og:title" content="Photos | Juan David Arroyave Ramirez">
-    <meta property="og:description" content="Places, university milestones, and work worth remembering.">
+    <meta property="og:title" content="Photos &amp; Videos | Juan David Arroyave Ramirez">
+    <meta property="og:description" content="Places, university milestones, and work worth remembering in photos and videos.">
     <meta property="og:image" content="https://davidarroyave.github.io/images/profile.webp">
     <meta property="og:url" content="https://davidarroyave.github.io/gallery.html">
-    <title>Photos | Juan David Arroyave Ramirez</title>
+    <title>Photos &amp; Videos | Juan David Arroyave Ramirez</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -23,7 +23,7 @@
                 <ul class="navbar-menu">
                     <li><a href="index.html#home">Home</a></li>
                     <li><a href="index.html#projects">Projects</a></li>
-                    <li><a href="gallery.html" aria-current="page">Photos</a></li>
+                    <li><a href="gallery.html" aria-current="page">Photos &amp; Videos</a></li>
                     <li>
                         <details class="dropdown">
                             <summary class="dropbtn">Recommended <span aria-hidden="true">⌄</span></summary>
@@ -63,10 +63,11 @@
                 <h1 id="journal-title">A collection of <span>life in motion.</span></h1>
                 <p>Browse destinations, university milestones, and moments from projects and technical events—all in one place.</p>
             </div>
-            <div class="travel-stats" aria-label="Photo collection totals">
+            <div class="travel-stats" aria-label="Photo and video collection totals">
                 <div><strong data-stat-collections>0</strong><span>collections</span></div>
                 <div><strong data-stat-categories>0</strong><span>categories</span></div>
-                <div><strong data-stat-photos>0</strong><span>photographs</span></div>
+                <div><strong data-stat-photos>0</strong><span>photos</span></div>
+                <div><strong data-stat-videos>0</strong><span>videos</span></div>
             </div>
         </section>
 
@@ -78,7 +79,7 @@
                 </div>
                 <p class="travel-status" data-gallery-status role="status" aria-live="polite"></p>
             </div>
-            <div class="travel-filters" data-category-filters role="group" aria-label="Filter photo collections by category"></div>
+            <div class="travel-filters" data-category-filters role="group" aria-label="Filter media collections by category"></div>
             <div class="destination-grid" data-collection-grid></div>
 
             <section class="photo-gallery-panel" data-photo-panel aria-labelledby="selected-destination-title" hidden>
@@ -104,18 +105,19 @@
         <p>More places, more stories. <a href="index.html">Back to the portfolio <span aria-hidden="true">↗</span></a></p>
     </footer>
 
-    <dialog class="travel-lightbox" data-lightbox aria-label="Photo viewer">
+    <dialog class="travel-lightbox" data-lightbox aria-label="Photo and video viewer">
         <div class="lightbox-content">
-            <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close photo viewer">×</button>
-            <button class="lightbox-nav lightbox-previous" type="button" data-lightbox-previous aria-label="Previous photo">←</button>
+            <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close media viewer">×</button>
+            <button class="lightbox-nav lightbox-previous" type="button" data-lightbox-previous aria-label="Previous item">←</button>
             <figure class="lightbox-figure">
-                <img data-lightbox-image alt="">
+                <img data-lightbox-image alt="" hidden>
+                <video data-lightbox-video controls playsinline preload="none" hidden></video>
                 <figcaption>
                     <span data-lightbox-caption></span>
                     <span class="lightbox-position" data-lightbox-position></span>
                 </figcaption>
             </figure>
-            <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Next photo">→</button>
+            <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next aria-label="Next item">→</button>
         </div>
     </dialog>
 

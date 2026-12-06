@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""Build optimized, static photo collections from the travel and photo source folders.
+"""Build optimized photo collections and index place videos from source folders.
 
-Add original photos to a collection folder, then run:
+Add original photos and place videos to a collection folder, then run:
     python tools/build_photo_gallery.py
 
 Existing travel albums remain in images/Travel/<Country>/<City>/. Add other photos to
-images/PhotoSources/<Places|University|Work>/<Collection>/. The generated WebP files
-and JavaScript manifest are the files used by the site; source uploads stay local.
+images/PhotoSources/<Places|University|Work>/<Collection>/. Generated WebP files and the
+JavaScript manifest are used by the site; place videos are referenced in their source folders.
 """
 
 from __future__ import annotations
 
 import json
 import re
+import shutil
+import subprocess
 from pathlib import Path
 
 from PIL import Image, ImageFilter, ImageOps
@@ -22,11 +24,14 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ROOT = ROOT / "images" / "Travel"
 PHOTO_SOURCE_ROOT = ROOT / "images" / "PhotoSources"
 OUTPUT_ROOT = ROOT / "images" / "photo-gallery"
+VIDEO_THUMBNAIL_ROOT = OUTPUT_ROOT / "video-thumbnails"
 DATA_FILE = ROOT / "photo-gallery-data.js"
 PROFILE_SOURCE = ROOT / "images" / "1716252453388.jpg"
 PROFILE_MASK = ROOT / "images" / "profile-mask.png"
 PROFILE_OUTPUT = ROOT / "images" / "profile.webp"
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
+VIDEO_EXTENSIONS = {".mp4"}
+FFMPEG_PATH = shutil.which("ffmpeg")
 MAX_EDGE = 1920
 PROFILE_MAX_EDGE = 900
 
@@ -117,6 +122,48 @@ def optimize_image(
         return image.size
 
 
+def build_video_thumbnail(source_path: Path, output_path: Path) -> str | None:
+    """Extract one small WebP poster without copying or modifying the source video."""
+    if not FFMPEG_PATH:
+        return None
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if output_path.exists() and output_path.stat().st_mtime_ns >= source_path.stat().st_mtime_ns:
+        return output_path.relative_to(ROOT).as_posix()
+
+    for seek_time in ("1", "0"):
+        command = [
+            FFMPEG_PATH,
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-nostdin",
+            "-y",
+            "-ss",
+            seek_time,
+            "-i",
+            str(source_path),
+            "-frames:v",
+            "1",
+            "-vf",
+            "scale=640:360:force_original_aspect_ratio=decrease,"
+            "pad=640:360:(ow-iw)/2:(oh-ih)/2:color=0x071b19",
+            "-an",
+            "-c:v",
+            "libwebp",
+            "-quality",
+            "78",
+            "-compression_level",
+            "5",
+            str(output_path),
+        ]
+        result = subprocess.run(command, capture_output=True, text=True)
+        if result.returncode == 0 and output_path.is_file() and output_path.stat().st_size:
+            return output_path.relative_to(ROOT).as_posix()
+
+    return None
+
+
 def build_profile_image() -> None:
     """Compose the portrait onto a neutral gradient without modifying its source."""
     if not PROFILE_SOURCE.exists() or not PROFILE_MASK.exists():
@@ -159,6 +206,7 @@ def collect_images(
     cover_name: str | None = None,
     show_in_gallery: bool = True,
     first_image_name: str | None = None,
+    include_videos: bool = False,
 ) -> dict[str, object] | None:
     """Optimize one source folder and return its static manifest entry."""
     source_images = sorted(
@@ -171,6 +219,14 @@ def collect_images(
             path.name.casefold() != (first_image_name or "").casefold(),
             path.relative_to(source_dir).as_posix().casefold(),
         ),
+    )
+    source_videos = sorted(
+        (
+            path
+            for path in source_dir.rglob("*")
+            if include_videos and path.is_file() and path.suffix.casefold() in VIDEO_EXTENSIONS
+        ),
+        key=lambda path: path.relative_to(source_dir).as_posix().casefold(),
     )
     if not source_images:
         return None
@@ -196,18 +252,31 @@ def collect_images(
         (photo for photo in photos if photo["filename"].casefold() == (cover_name or "").casefold()),
         photos[0],
     )
+    videos: list[dict[str, str]] = []
+    for source_path in source_videos:
+        relative_path = source_path.relative_to(source_dir)
+        thumbnail_path = (
+            VIDEO_THUMBNAIL_ROOT / collection_id / relative_path.with_suffix(".webp")
+        )
+        video = {"src": source_path.relative_to(ROOT).as_posix()}
+        poster = build_video_thumbnail(source_path, thumbnail_path)
+        if poster:
+            video["poster"] = poster
+        videos.append(video)
     return {
         "id": collection_id,
         "category": category,
         "title": title,
         "subtitle": subtitle,
         "count": len(photos),
+        "videoCount": len(videos),
         "showInGallery": show_in_gallery,
         "cover": cover_photo["src"],
         "images": [
             {key: value for key, value in photo.items() if key != "filename"}
             for photo in photos
         ],
+        "videos": videos,
     }
 
 
@@ -233,6 +302,7 @@ def build_collections() -> list[dict[str, object]]:
                     country,
                     make_slug(country_dir.name, city_dir.name),
                     COVER_IMAGES.get((country_dir.name.casefold(), city_dir.name.casefold())),
+                    include_videos=True,
                 )
                 if collection:
                     collections.append(collection)
@@ -264,6 +334,7 @@ def build_collections() -> list[dict[str, object]]:
                         True,
                     ),
                     first_image_name=FIRST_IMAGES.get((category_key, album_key)),
+                    include_videos=category_key == "places",
                 )
                 if collection:
                     collections.append(collection)
@@ -287,9 +358,22 @@ def main() -> None:
     )
 
     photo_count = sum(int(collection["count"]) for collection in collections)
-    print(
-        f"Generated {photo_count} photos across {len(collections)} collections."
+    video_count = sum(int(collection["videoCount"]) for collection in collections)
+    thumbnail_count = sum(
+        1
+        for collection in collections
+        for video in collection["videos"]
+        if "poster" in video
     )
+    print(
+        f"Generated {photo_count} photos and {video_count} videos "
+        f"across {len(collections)} collections."
+    )
+    if thumbnail_count < video_count:
+        print(
+            f"Warning: generated {thumbnail_count} of {video_count} video thumbnails; "
+            "install FFmpeg to create missing posters."
+        )
     print(f"Gallery manifest: {DATA_FILE.relative_to(ROOT)}")
 
 

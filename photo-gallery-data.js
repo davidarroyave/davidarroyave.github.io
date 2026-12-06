@@ -5,6 +5,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Colombia",
     "subtitle": "",
     "count": 21,
+    "videoCount": 8,
     "showInGallery": true,
     "cover": "images/photo-gallery/places/colombia/IMG20261127210059.webp",
     "images": [
@@ -134,6 +135,40 @@ window.PHOTO_COLLECTIONS = [
         "width": 1600,
         "height": 900
       }
+    ],
+    "videos": [
+      {
+        "src": "images/PhotoSources/Places/Colombia/video1.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video1.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video2.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video2.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video3.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video3.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video4.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video4.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video5.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video5.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video6.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video6.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video7.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video7.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Colombia/video8.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-colombia/video8.webp"
+      }
     ]
   },
   {
@@ -142,6 +177,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Islands",
     "subtitle": "",
     "count": 5,
+    "videoCount": 0,
     "showInGallery": true,
     "cover": "images/photo-gallery/places/islands/photo3.webp",
     "images": [
@@ -175,7 +211,8 @@ window.PHOTO_COLLECTIONS = [
         "width": 1440,
         "height": 1920
       }
-    ]
+    ],
+    "videos": []
   },
   {
     "id": "places-switzerland",
@@ -183,6 +220,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Switzerland",
     "subtitle": "",
     "count": 72,
+    "videoCount": 10,
     "showInGallery": true,
     "cover": "images/photo-gallery/places/switzerland/IMG20261101132814.webp",
     "images": [
@@ -618,6 +656,48 @@ window.PHOTO_COLLECTIONS = [
         "width": 1440,
         "height": 1920
       }
+    ],
+    "videos": [
+      {
+        "src": "images/PhotoSources/Places/Switzerland/Paris_Train_Swiss.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/Paris_Train_Swiss.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/Paris_Train_Swiss_2.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/Paris_Train_Swiss_2.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/Paris_Train_Swiss_3.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/Paris_Train_Swiss_3.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101111509.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101111509.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101130600.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101130600.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101132053.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101132053.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101134546.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101134546.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101134854.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101134854.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101135144.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101135144.webp"
+      },
+      {
+        "src": "images/PhotoSources/Places/Switzerland/VID20261101152146.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/places-switzerland/VID20261101152146.webp"
+      }
     ]
   },
   {
@@ -626,6 +706,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Paris",
     "subtitle": "France",
     "count": 80,
+    "videoCount": 18,
     "showInGallery": true,
     "cover": "images/photo-gallery/France/Paris/IMG20261030203704.webp",
     "images": [
@@ -1109,6 +1190,80 @@ window.PHOTO_COLLECTIONS = [
         "width": 1440,
         "height": 1920
       }
+    ],
+    "videos": [
+      {
+        "src": "images/Travel/France/Paris/VID20261030171524.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030171524.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030172007.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030172007.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030172206.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030172206.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030172336.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030172336.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030175638.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030175638.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030175717.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030175717.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030182708.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030182708.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030200014.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030200014.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030203140.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030203140.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030203514.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030203514.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030204010.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030204010.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030210017.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030210017.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030210024.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030210024.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030210607.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030210607.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030211224.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030211224.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030211301.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030211301.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030212639.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030212639.webp"
+      },
+      {
+        "src": "images/Travel/France/Paris/VID20261030220124.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/france-paris/VID20261030220124.webp"
+      }
     ]
   },
   {
@@ -1117,6 +1272,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Madrid",
     "subtitle": "Spain",
     "count": 90,
+    "videoCount": 15,
     "showInGallery": true,
     "cover": "images/photo-gallery/Spain/Madrid/IMG20261022153836.webp",
     "images": [
@@ -1660,6 +1816,68 @@ window.PHOTO_COLLECTIONS = [
         "width": 1440,
         "height": 1920
       }
+    ],
+    "videos": [
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021165117.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021165117.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021172453.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021172453.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021200319.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021200319.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021200352.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021200352.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021204320.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021204320.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021212354.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021212354.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261021212802.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261021212802.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022105220.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022105220.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022105525.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022105525.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022105602.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022105602.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022110910.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022110910.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022111000.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022111000.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022133507.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022133507.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID20261022152135.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID20261022152135.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Madrid/VID_20261022_133309.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-madrid/VID_20261022_133309.webp"
+      }
     ]
   },
   {
@@ -1668,6 +1886,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Tenerife",
     "subtitle": "Spain",
     "count": 26,
+    "videoCount": 8,
     "showInGallery": true,
     "cover": "images/photo-gallery/Spain/Tenerife/IMG20261029112148.webp",
     "images": [
@@ -1827,6 +2046,40 @@ window.PHOTO_COLLECTIONS = [
         "width": 1440,
         "height": 1920
       }
+    ],
+    "videos": [
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261028182220.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261028182220.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261028183425.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261028183425.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261028185600.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261028185600.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261028185845.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261028185845.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261028194154.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261028194154.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261029120953.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261029120953.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261029121314.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261029121314.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Tenerife/VID20261029122147.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-tenerife/VID20261029122147.webp"
+      }
     ]
   },
   {
@@ -1835,6 +2088,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Toledo",
     "subtitle": "Spain",
     "count": 100,
+    "videoCount": 12,
     "showInGallery": true,
     "cover": "images/photo-gallery/Spain/Toledo/IMG20261024142646.webp",
     "images": [
@@ -2438,6 +2692,56 @@ window.PHOTO_COLLECTIONS = [
         "width": 1440,
         "height": 1920
       }
+    ],
+    "videos": [
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261023134654.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261023134654.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261023210753.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261023210753.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025083812.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025083812.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025134320.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025134320.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025135426.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025135426.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025141107[1].mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025141107[1].webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025173251.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025173251.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025174230.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025174230.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261025175338.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261025175338.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261026195851.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261026195851.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261026204209.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261026204209.webp"
+      },
+      {
+        "src": "images/Travel/Spain/Toledo/VID20261026212546.mp4",
+        "poster": "images/photo-gallery/video-thumbnails/spain-toledo/VID20261026212546.webp"
+      }
     ]
   },
   {
@@ -2446,6 +2750,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "University",
     "subtitle": "Study & milestones",
     "count": 16,
+    "videoCount": 0,
     "showInGallery": true,
     "cover": "images/photo-gallery/university/university/UPB4.webp",
     "images": [
@@ -2545,7 +2850,8 @@ window.PHOTO_COLLECTIONS = [
         "width": 1200,
         "height": 1471
       }
-    ]
+    ],
+    "videos": []
   },
   {
     "id": "work-work",
@@ -2553,6 +2859,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Work",
     "subtitle": "Professional life & projects",
     "count": 2,
+    "videoCount": 0,
     "showInGallery": true,
     "cover": "images/photo-gallery/work/work/23.webp",
     "images": [
@@ -2568,7 +2875,8 @@ window.PHOTO_COLLECTIONS = [
         "width": 1443,
         "height": 1920
       }
-    ]
+    ],
+    "videos": []
   },
   {
     "id": "university-certificates",
@@ -2576,6 +2884,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Certificates",
     "subtitle": "Learning & credentials",
     "count": 13,
+    "videoCount": 0,
     "showInGallery": false,
     "cover": "images/photo-gallery/university/certificates/PowerBICourse_001.webp",
     "images": [
@@ -2657,7 +2966,8 @@ window.PHOTO_COLLECTIONS = [
         "width": 804,
         "height": 567
       }
-    ]
+    ],
+    "videos": []
   },
   {
     "id": "work-conferences",
@@ -2665,6 +2975,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Conferences",
     "subtitle": "Talks & technical events",
     "count": 22,
+    "videoCount": 0,
     "showInGallery": true,
     "cover": "images/photo-gallery/work/conferences/lectures/Pycon_IMG_20260726.webp",
     "images": [
@@ -2800,7 +3111,8 @@ window.PHOTO_COLLECTIONS = [
         "width": 1920,
         "height": 851
       }
-    ]
+    ],
+    "videos": []
   },
   {
     "id": "work-dashboards",
@@ -2808,6 +3120,7 @@ window.PHOTO_COLLECTIONS = [
     "title": "Dashboards",
     "subtitle": "Analytics & model monitoring",
     "count": 8,
+    "videoCount": 0,
     "showInGallery": false,
     "cover": "images/photo-gallery/work/dashboards/mlflowpic2.webp",
     "images": [
@@ -2859,6 +3172,7 @@ window.PHOTO_COLLECTIONS = [
         "width": 1910,
         "height": 1075
       }
-    ]
+    ],
+    "videos": []
   }
 ];

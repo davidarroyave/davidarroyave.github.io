@@ -2979,9 +2979,9 @@ img.footer-wordmark:hover {
 
 .travel-stats {
     display: grid;
-    grid-template-columns: repeat(3, minmax(76px, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
-    width: min(100%, 430px);
+    width: min(100%, 520px);
     margin: 0 auto;
     padding: 15px;
     border: 1px solid rgba(8, 121, 109, 0.12);
@@ -3279,7 +3279,7 @@ img.footer-wordmark:hover {
     border-radius: 14px;
     background: #dce9e5;
     box-shadow: 0 8px 22px rgba(13, 48, 42, 0.09);
-    cursor: zoom-in;
+    cursor: pointer;
     text-align: left;
     transition: transform 180ms ease, box-shadow 180ms ease;
 }
@@ -3295,6 +3295,62 @@ img.footer-wordmark:hover {
     height: auto;
     border-radius: 0;
     object-fit: cover;
+}
+
+.travel-video-preview {
+    position: relative;
+    display: grid;
+    aspect-ratio: 16 / 9;
+    place-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 72% 18%, rgba(49, 153, 135, 0.34), transparent 34%),
+        linear-gradient(135deg, #123a35, #071b19);
+}
+
+.travel-video-preview img {
+    grid-area: 1 / 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.travel-video-play {
+    display: grid;
+    z-index: 1;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    padding-left: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.14);
+    color: white;
+    font-size: 1.15rem;
+    backdrop-filter: blur(8px);
+    transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.travel-video-card:hover .travel-video-play {
+    transform: scale(1.08);
+    background: rgba(255, 255, 255, 0.24);
+}
+
+.travel-video-type {
+    position: absolute;
+    z-index: 1;
+    top: 10px;
+    left: 10px;
+    padding: 5px 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 999px;
+    background: rgba(5, 32, 29, 0.58);
+    color: white;
+    font-size: 0.66rem;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px);
 }
 
 .travel-photo-index {
@@ -3361,6 +3417,19 @@ img.footer-wordmark:hover {
     max-height: calc(100dvh - 130px);
     border-radius: 10px;
     object-fit: contain;
+}
+
+.lightbox-figure video {
+    display: block;
+    width: min(100%, 1000px);
+    max-height: calc(100dvh - 130px);
+    border-radius: 10px;
+    background: #000;
+}
+
+.lightbox-figure img[hidden],
+.lightbox-figure video[hidden] {
+    display: none;
 }
 
 .lightbox-figure figcaption {
@@ -3680,6 +3749,10 @@ img.footer-wordmark:hover {
     }
 
     .lightbox-figure img {
+        max-height: calc(100dvh - 150px);
+    }
+
+    .lightbox-figure video {
         max-height: calc(100dvh - 150px);
     }
 

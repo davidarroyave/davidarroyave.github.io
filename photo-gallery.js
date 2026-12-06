@@ -16,6 +16,24 @@
             || collection.images[0];
     }
 
+    function getCollectionMedia(collection) {
+        return [
+            ...collection.images.map((photo) => ({ ...photo, mediaType: "photo" })),
+            ...(collection.videos || []).map((video) => ({ ...video, mediaType: "video" })),
+        ];
+    }
+
+    function formatCollectionCounts(collection) {
+        const photoCount = collection.count;
+        const videoCount = collection.videoCount || 0;
+        const counts = [`${photoCount} ${photoCount === 1 ? "photo" : "photos"}`];
+
+        if (videoCount) {
+            counts.push(`${videoCount} ${videoCount === 1 ? "video" : "videos"}`);
+        }
+        return counts.join(" · ");
+    }
+
     function initializePhotoGallery() {
         const gallery = document.querySelector("[data-photo-gallery]");
         if (!gallery) return;
@@ -31,6 +49,7 @@
         const closeGalleryButton = gallery.querySelector("[data-close-gallery]");
         const lightbox = document.querySelector("[data-lightbox]");
         const lightboxImage = lightbox?.querySelector("[data-lightbox-image]");
+        const lightboxVideo = lightbox?.querySelector("[data-lightbox-video]");
         const lightboxCaption = lightbox?.querySelector("[data-lightbox-caption]");
         const lightboxPosition = lightbox?.querySelector("[data-lightbox-position]");
         const previousButton = lightbox?.querySelector("[data-lightbox-previous]");
@@ -39,15 +58,20 @@
         const statCollections = gallery.querySelector("[data-stat-collections]");
         const statCategories = gallery.querySelector("[data-stat-categories]");
         const statPhotos = gallery.querySelector("[data-stat-photos]");
+        const statVideos = gallery.querySelector("[data-stat-videos]");
 
-        let selectedCategory = "All photos";
+        let selectedCategory = "All media";
         let activeCollection = null;
-        let activePhotos = [];
-        let activePhotoIndex = 0;
+        let activeMedia = [];
+        let activeMediaIndex = 0;
         let lightboxReturnTarget = null;
 
         const totalPhotos = collections.reduce(
             (total, collection) => total + collection.count,
+            0
+        );
+        const totalVideos = collections.reduce(
+            (total, collection) => total + (collection.videoCount || 0),
             0
         );
         const categories = [...new Set(collections.map((collection) => collection.category))];
@@ -55,6 +79,7 @@
         if (statCollections) statCollections.textContent = String(collections.length);
         if (statCategories) statCategories.textContent = String(categories.length);
         if (statPhotos) statPhotos.textContent = String(totalPhotos);
+        if (statVideos) statVideos.textContent = String(totalVideos);
 
         function updateFilterState() {
             filterContainer.querySelectorAll("[data-category]").forEach((button) => {
@@ -66,25 +91,31 @@
 
             let visibleCount = 0;
             collectionGrid.querySelectorAll("[data-collection-card]").forEach((card) => {
-                const isVisible = selectedCategory === "All photos"
+                const isVisible = selectedCategory === "All media"
                     || card.dataset.category === selectedCategory;
                 card.hidden = !isVisible;
                 if (isVisible) visibleCount += 1;
             });
 
             if (status) {
-                const visiblePhotos = collections
-                    .filter((collection) => (
-                        selectedCategory === "All photos"
-                        || collection.category === selectedCategory
-                    ))
-                    .reduce((total, collection) => total + collection.count, 0);
-                status.textContent = `${visibleCount} ${visibleCount === 1 ? "collection" : "collections"} · ${visiblePhotos} photographs`;
+                const visibleCollections = collections.filter((collection) => (
+                    selectedCategory === "All media"
+                    || collection.category === selectedCategory
+                ));
+                const visiblePhotos = visibleCollections.reduce(
+                    (total, collection) => total + collection.count,
+                    0
+                );
+                const visibleVideos = visibleCollections.reduce(
+                    (total, collection) => total + (collection.videoCount || 0),
+                    0
+                );
+                status.textContent = `${visibleCount} ${visibleCount === 1 ? "collection" : "collections"} · ${visiblePhotos} photos · ${visibleVideos} videos`;
             }
 
             if (
                 activeCollection
-                && selectedCategory !== "All photos"
+                && selectedCategory !== "All media"
                 && activeCollection.category !== selectedCategory
             ) {
                 closeGallery();
@@ -103,60 +134,115 @@
             filterContainer.appendChild(button);
         }
 
+        function clearLightboxVideo() {
+            if (!lightboxVideo) return;
+            lightboxVideo.pause();
+            lightboxVideo.removeAttribute("src");
+            lightboxVideo.removeAttribute("poster");
+            lightboxVideo.hidden = true;
+            lightboxVideo.load();
+        }
+
         function openLightbox(index, returnTarget) {
-            if (!lightbox || !activePhotos.length) return;
+            if (!lightbox || !activeMedia.length) return;
 
-            activePhotoIndex = (index + activePhotos.length) % activePhotos.length;
+            activeMediaIndex = (index + activeMedia.length) % activeMedia.length;
             lightboxReturnTarget = returnTarget || document.activeElement;
-            const photo = activePhotos[activePhotoIndex];
-            const caption = [activeCollection.title, activeCollection.subtitle]
-                .filter(Boolean)
-                .join(" · ");
+            const media = activeMedia[activeMediaIndex];
+            const captionParts = [activeCollection.title, activeCollection.subtitle];
 
-            lightboxImage.src = photo.src;
-            lightboxImage.alt = photo.alt;
-            lightboxCaption.textContent = caption;
-            lightboxPosition.textContent = `${activePhotoIndex + 1} / ${activePhotos.length}`;
-            previousButton.disabled = activePhotos.length < 2;
-            nextButton.disabled = activePhotos.length < 2;
+            if (media.mediaType === "video" && lightboxVideo) {
+                clearLightboxVideo();
+                lightboxImage.hidden = true;
+                lightboxVideo.hidden = false;
+                lightboxVideo.src = media.src;
+                if (media.poster) {
+                    lightboxVideo.poster = media.poster;
+                } else {
+                    lightboxVideo.removeAttribute("poster");
+                }
+                lightboxVideo.setAttribute(
+                    "aria-label",
+                    `Video ${activeMediaIndex - activeCollection.count + 1} of ${activeCollection.videoCount} from ${activeCollection.title}`
+                );
+                lightboxVideo.load();
+            } else {
+                clearLightboxVideo();
+                lightboxImage.hidden = false;
+                lightboxImage.src = media.src;
+                lightboxImage.alt = media.alt;
+            }
+
+            lightboxCaption.textContent = captionParts.filter(Boolean).join(" · ");
+            lightboxPosition.textContent = `${activeMediaIndex + 1} / ${activeMedia.length}`;
+            previousButton.disabled = activeMedia.length < 2;
+            nextButton.disabled = activeMedia.length < 2;
 
             if (!lightbox.open) lightbox.showModal();
         }
 
-        function updateLightboxPhoto(step) {
-            if (!activePhotos.length) return;
-            openLightbox(activePhotoIndex + step, lightboxReturnTarget);
+        function updateLightboxMedia(step) {
+            if (!activeMedia.length) return;
+            openLightbox(activeMediaIndex + step, lightboxReturnTarget);
         }
 
-        function createPhotoButton(photo, index, collection) {
-            const button = createElement("button", "travel-photo-card");
+        function createMediaButton(media, index, collection) {
+            const isVideo = media.mediaType === "video";
+            const totalMedia = collection.count + (collection.videoCount || 0);
+            const button = createElement(
+                "button",
+                `travel-photo-card${isVideo ? " travel-video-card" : ""}`
+            );
             button.type = "button";
+            button.dataset.mediaType = media.mediaType;
             button.setAttribute(
                 "aria-label",
-                `Open photo ${index + 1} of ${collection.count} from ${collection.title}, ${collection.category}`
+                isVideo
+                    ? `Play video ${index - collection.count + 1} of ${collection.videoCount} from ${collection.title}, ${collection.category}`
+                    : `Open photo ${index + 1} of ${totalMedia} from ${collection.title}, ${collection.category}`
             );
 
-            const image = document.createElement("img");
-            image.src = photo.src;
-            image.alt = photo.alt;
-            if (photo.width) image.width = photo.width;
-            if (photo.height) image.height = photo.height;
-            image.loading = "lazy";
-            image.decoding = "async";
+            if (isVideo) {
+                const preview = createElement("span", "travel-video-preview");
+                if (media.poster) {
+                    const thumbnail = document.createElement("img");
+                    thumbnail.src = media.poster;
+                    thumbnail.alt = "";
+                    thumbnail.loading = "lazy";
+                    thumbnail.decoding = "async";
+                    preview.appendChild(thumbnail);
+                }
+                const videoType = createElement("span", "travel-video-type", "Video");
+                const playIcon = createElement("span", "travel-video-play", "▶");
+                playIcon.setAttribute("aria-hidden", "true");
+                preview.append(videoType, playIcon);
+                button.appendChild(preview);
+            } else {
+                const image = document.createElement("img");
+                image.src = media.src;
+                image.alt = media.alt;
+                if (media.width) image.width = media.width;
+                if (media.height) image.height = media.height;
+                image.loading = "lazy";
+                image.decoding = "async";
+                button.appendChild(image);
+            }
 
             const indexLabel = createElement(
                 "span",
                 "travel-photo-index",
                 String(index + 1).padStart(2, "0")
             );
-            button.append(image, indexLabel);
+            button.appendChild(indexLabel);
             button.addEventListener("click", () => openLightbox(index, button));
             return button;
         }
 
         function closeGallery() {
+            if (lightbox?.open) lightbox.close();
+            else clearLightboxVideo();
             activeCollection = null;
-            activePhotos = [];
+            activeMedia = [];
             photoGrid.replaceChildren();
             photoPanel.hidden = true;
 
@@ -175,16 +261,16 @@
 
         function openCollection(collection, shouldScroll = true) {
             activeCollection = collection;
-            activePhotos = collection.images;
+            activeMedia = getCollectionMedia(collection);
             activeCategory.textContent = collection.subtitle
                 ? `${collection.category} · ${collection.subtitle}`
                 : collection.category;
             activeTitle.textContent = collection.title;
-            activeCount.textContent = `${collection.count} photographs`;
+            activeCount.textContent = formatCollectionCounts(collection);
             photoGrid.replaceChildren();
 
-            collection.images.forEach((photo, index) => {
-                photoGrid.appendChild(createPhotoButton(photo, index, collection));
+            activeMedia.forEach((media, index) => {
+                photoGrid.appendChild(createMediaButton(media, index, collection));
             });
 
             collectionGrid.querySelectorAll("[data-collection-open]").forEach((button) => {
@@ -211,7 +297,7 @@
             button.setAttribute("aria-expanded", "false");
             button.setAttribute(
                 "aria-label",
-                `Explore ${collection.category} collection ${collection.title}, ${collection.count} photographs`
+                `Explore ${collection.category} collection ${collection.title}, ${formatCollectionCounts(collection)}`
             );
 
             const cover = createElement("span", "destination-cover");
@@ -232,7 +318,7 @@
             cover.appendChild(createElement(
                 "span",
                 "destination-photo-count",
-                `${collection.count} photos`
+                formatCollectionCounts(collection)
             ));
 
             const details = createElement("span", "destination-details");
@@ -257,27 +343,28 @@
             collectionGrid.appendChild(createElement(
                 "p",
                 "gallery-empty",
-                "No photo collections yet. Add originals to images/PhotoSources/<Places|University|Work>/<Collection>/ and rebuild the gallery."
+                "No collections yet. Add photos and place MP4s to their source folders, then rebuild the gallery."
             ));
             if (status) status.textContent = "No collections yet";
             return;
         }
 
-        createFilterButton("All photos");
+        createFilterButton("All media");
         categories.forEach(createFilterButton);
         collections.forEach(createCollectionCard);
         updateFilterState();
 
         closeGalleryButton.addEventListener("click", closeGallery);
         closeLightboxButton.addEventListener("click", () => lightbox.close());
-        previousButton.addEventListener("click", () => updateLightboxPhoto(-1));
-        nextButton.addEventListener("click", () => updateLightboxPhoto(1));
+        previousButton.addEventListener("click", () => updateLightboxMedia(-1));
+        nextButton.addEventListener("click", () => updateLightboxMedia(1));
 
         lightbox.addEventListener("click", (event) => {
             if (event.target === lightbox) lightbox.close();
         });
 
         lightbox.addEventListener("close", () => {
+            clearLightboxVideo();
             if (lightboxReturnTarget instanceof HTMLElement) {
                 lightboxReturnTarget.focus();
             }
@@ -285,12 +372,13 @@
 
         document.addEventListener("keydown", (event) => {
             if (!lightbox.open) return;
+            if (event.target === lightboxVideo) return;
             if (event.key === "ArrowLeft") {
                 event.preventDefault();
-                updateLightboxPhoto(-1);
+                updateLightboxMedia(-1);
             } else if (event.key === "ArrowRight") {
                 event.preventDefault();
-                updateLightboxPhoto(1);
+                updateLightboxMedia(1);
             }
         });
 
