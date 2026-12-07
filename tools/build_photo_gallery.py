@@ -31,6 +31,8 @@ PROFILE_MASK = ROOT / "images" / "profile-mask.png"
 PROFILE_OUTPUT = ROOT / "images" / "profile.webp"
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 VIDEO_EXTENSIONS = {".mp4"}
+# Local-only folders (e.g. uncompressed originals) must never reach the manifest.
+EXCLUDED_SOURCE_DIRS = {"originals"}
 FFMPEG_PATH = shutil.which("ffmpeg")
 MAX_EDGE = 1920
 PROFILE_MAX_EDGE = 900
@@ -88,6 +90,14 @@ COLLECTION_GALLERY_VISIBILITY = {
     ("university", "certificates"): False,
     ("work", "dashboards"): False,
 }
+
+
+def under_excluded_dir(path: Path, base: Path) -> bool:
+    """True when a source file lives in a local-only subfolder such as originals/."""
+    return any(
+        part.casefold() in EXCLUDED_SOURCE_DIRS
+        for part in path.relative_to(base).parts[:-1]
+    )
 
 
 def display_name(folder_name: str) -> str:
@@ -213,7 +223,9 @@ def collect_images(
         (
             path
             for path in source_dir.rglob("*")
-            if path.is_file() and path.suffix.casefold() in IMAGE_EXTENSIONS
+            if path.is_file()
+            and path.suffix.casefold() in IMAGE_EXTENSIONS
+            and not under_excluded_dir(path, source_dir)
         ),
         key=lambda path: (
             path.name.casefold() != (first_image_name or "").casefold(),
@@ -224,7 +236,10 @@ def collect_images(
         (
             path
             for path in source_dir.rglob("*")
-            if include_videos and path.is_file() and path.suffix.casefold() in VIDEO_EXTENSIONS
+            if include_videos
+            and path.is_file()
+            and path.suffix.casefold() in VIDEO_EXTENSIONS
+            and not under_excluded_dir(path, source_dir)
         ),
         key=lambda path: path.relative_to(source_dir).as_posix().casefold(),
     )
