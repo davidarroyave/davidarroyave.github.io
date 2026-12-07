@@ -5,4 +5,10 @@
 # git commit -m "Track video file with LFS"
 
 video/ArymaDemoVideo1.mp4 filter=lfs diff=lfs merge=lfs -text
-*.mp4 filter=lfs diff=lfs merge=lfs -text
+# Only the legacy root video/ folder uses LFS. Place videos under images/ are
+# pre-compressed 720p H.264 files that must publish as regular blobs, because
+# GitHub Pages cannot serve Git LFS pointer files.
+video/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+# The site banner must publish as a regular blob or GitHub Pages cannot play it.
+video/portfolio-strip.mp4 -filter -diff -merge
+images/**/*.mp4 -filter -diff -merge
